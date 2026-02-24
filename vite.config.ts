@@ -68,10 +68,12 @@ export default defineConfig(({ command, mode }) => {
             host: "127.0.0.1"
         },
         build: {
+            // 输出目录
             outDir: join(outputApp, "renderer"),
             emptyOutDir: true,
             rollupOptions: {
                 input: {
+                    // 入口文件
                     main: join(__dirname, "/src/renderer/index.html"),
                 },
             }
